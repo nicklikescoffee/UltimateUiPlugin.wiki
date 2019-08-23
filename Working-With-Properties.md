@@ -47,7 +47,7 @@ Consider the following code which will throw an error:
 				</StackPanel>", "True", "False", "False", "BaseDark", "Green")
 	plugin command("UltimateUI.dll", "UI Set Property", "Visibility", "nameTextBox", "True")
 
-As you can see Ultimate UI will tell you that you need to use a certain function in order to correctly set this property. This is a helper function that will give you a list of options to choose from. We will talk about helper functions in the next section but for now, paste the following code and you will see now that the error is gone.
+As you can see Ultimate UI will tell you that you need to use a certain function in order to correctly set this property. This is a property function that will give you a list of options to choose from. We will talk about property functions in the next section but for now, paste the following code and you will see now that the error is gone.
 
 	plugin command("UltimateUI.dll", "UI Load XAML", "<StackPanel Orientation=\"Horizontal\" Height=\"30\">
 					<TextBlock Text=\"Name\"/>
@@ -55,4 +55,14 @@ As you can see Ultimate UI will tell you that you need to use a certain function
 				</StackPanel>", "True", "False", "False", "BaseDark", "Green")
 	plugin command("UltimateUI.dll", "UI Set Property", "Visibility", "nameTextBox", $plugin function("UltimateUI.dll", "$UI Visibility", "Hidden"))
 
-### Helper Functions
+### Property Functions
+
+Property functions will help you correctly set certain properties. As noted in the Exceptions section - sometimes Ultimate UI will tell you to use a property function in order to set a certain property.
+
+Property functions will give you a list of valid options to choose from making it much easier to set properties where it may be difficult to know exactly what to fill in for the value.
+
+You can find these property functions under the Property Functions section.
+
+### UI Font Family
+
+UI Font Family will show you all of the fonts you have installed on your machine. This does not necessarily mean that your users will have these fonts installed. So it's a good idea to choose a font that you think your users will have installed.
