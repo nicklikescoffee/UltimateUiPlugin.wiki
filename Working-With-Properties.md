@@ -1,1 +1,1 @@
-.
+In Ultimate UI you can get and set properties for several Controls.
