@@ -31,3 +31,11 @@ Enable Full Height will allow your UI to consume the maximum amount of space. Th
 Enabling full height will hide the browser, so only do this on applications where you do not want the user to see the browser.
 
 Enabling full height will automatically figure out for you if you are inside of Ubot, or if you are in compiled, or if there is a menu or run bar or both and then figure out the height.
+
+### Hiding The Run Bar
+
+In many applications, you may wish to hide the run bar for your compiled application. Especially when you want to remove all visual traces of a Ubot Studio application.
+
+However, doing so will leave a 1 pixel line at the top of your UI. In order to remove this line you can choose to set the parameter Hide Run Bar to be True.
+
+When you set Hide Run Bar to be True the run bar will be hidden regardless if you chose to hide it during compilation or not. So only set this option to be True if you plan on hiding the run bar.
