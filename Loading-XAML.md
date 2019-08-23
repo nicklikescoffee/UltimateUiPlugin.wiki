@@ -16,3 +16,18 @@ Note that we do not need to paste in code for a Window or UserControl, in fact, 
 
 You also should not subscribe to events inside of your XAML code. Instead, use the commands that Ultimate UI provides to subscribe to events.
 
+### Enabling Full Height
+
+Now that we have a line of XAML you will notice that it takes up very little space for the UI. Sometimes this is desirable, however, oftentimes you will want your UI to take up the entire space of the application. The first step towards doing this is to set the parameter Enable Full Height to True.
+
+`plugin command("UltimateUI.dll", "UI Load XAML", "<TextBlock Text=\"Hello World\"/>", "True", "False", "False", "BaseLight", "Blue")`
+
+Enable Full Height will allow your UI to consume the maximum amount of space. This is important because if your user resizes the application while this is set to False then they may see that light blue color that is a part of Ubot. To get rid of this blue color try using a Control such as a Grid with a background color as the root Control for your UI.
+
+`plugin command("UltimateUI.dll", "UI Load XAML", "<Grid Background=\"Red\">
+        <TextBlock Text=\"Hello World\"/>
+    </Grid>", "True", "False", "False", "BaseLight", "Blue")`
+
+Enabling full height will hide the browser, so only do this on applications where you do not want the user to see the browser.
+
+Enabling full height will automatically figure out for you if you are inside of Ubot, or if you are in compiled, or if there is a menu or run bar or both and then figure out the height.
