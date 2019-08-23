@@ -114,3 +114,15 @@ Because we are now using the dark theme you may want to make the TextBlocks more
 `Foreground="White"`
 
 You should now have a dark theme with white TextBlocks. The dark theme will automatically take care of the TextBoxes and Button.
+
+### Working With Metro Controls
+
+You will find sections for Metro Commands and Functions in the Ubot sidebar. These will help you get and set properties for Metro specific Controls. Metro specific Controls are Controls that look like the following:
+
+`<Controls:NumericUpDown Minimum = 0, Maximum = 10000, Interval = 5, StringFormat="C2"/>`
+
+Controls that begin with "Controls:" are Metro Controls. These Controls must begin with a capital "C" - sometimes in the Metro documentation they use a lowercase "c" - this will not work and you will have to change this to be a capital "C"
+
+Getting and setting properties on these Metro Controls is the same as any other control.
+
+Metro will automatically style many Controls, even Controls that are not Metro specific. For example, a Button will automatically be styled by Metro, however, it is still a normal Button. And because of that, it is not under the Metro Commands/Functions sections. Instead, to manipulate properties and subscribe to Events you can simply use the normal Button commands and functions for this purpose.
