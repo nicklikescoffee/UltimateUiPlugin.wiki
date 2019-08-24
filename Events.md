@@ -15,7 +15,7 @@ Let's take a look at some code:
 		alert(#_key)
 	}
 
-This code will create a basic UI for us to use and then subscribe to the KeyUp event on the TextBox Control. UltimateUI will pass the Key as the first parameter to the command you wish to use. This is an experimental feature and is unique to the Key events. So you will not be able to pass a parameter for the other event types at this time.
+This code will create a basic UI for us to use and then subscribe to the KeyUp event on the TextBox Control. UltimateUI will pass the Key as the first parameter to the command you wish to use. This is an experimental feature and is unique to the Key events and the drop event. So you will not be able to pass a parameter for the other event types at this time.
 
 The command, in this case, takes in the _key parameter and then alerts the value of that.
 
