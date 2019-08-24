@@ -19,3 +19,21 @@ This code will create a basic UI for us to use and then subscribe to the KeyUp e
 
 The command, in this case, takes in the _key parameter and then alerts the value of that.
 
+### Specific Control Events
+
+Several Controls have commands to subscribe to events in UltimateUI. Let's now subscribe a Button's Click event in UltimateUI:
+
+	plugin command("UltimateUI.dll", "UI Load XAML", "<StackPanel>
+				<TextBox x:Name=\"nameTextBox\" Text=\"Enter your name...\"/>
+				<Button x:Name=\"sayHelloButton\" Content=\"Say Hello\" Width=\"100\" Height=\"35\"/>
+			</StackPanel>", "False", "False", "False", "BaseLight", "Blue")
+	plugin command("UltimateUI.dll", "UI Add Button Event", "Click", "sayHelloButton", "SayHello")
+	define SayHello {
+		alert("Hello {$plugin function("UltimateUI.dll", "$UI Get TextBox Property", "Text", "nameTextBox")}")
+	}
+
+When you click on the Button the SayHello command will run and alert the value of the TextBox in this example.
+
+### Unsubscribing Events
+
+In UltimateUI you can unsubscribe from all events using the command UI Unsubscribe Events. You can then resubscribe to any events that you need at that time.
