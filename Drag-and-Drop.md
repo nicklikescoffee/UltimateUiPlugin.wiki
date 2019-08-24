@@ -1,6 +1,6 @@
 UltimateUI supports Drag-and-Drop for text and files via the Drop event.
 
-###How To Use Drag-and-Drop
+### How To Use Drag-and-Drop
 
 You can subscribe to the Drop event by using UI Add Event. On the Control you will need to set the property AllowDrop to be True.
 
