@@ -17,3 +17,5 @@ Other Controls will allow you to drop files or text on them and then do somethin
 	}
 
 To test this try highlighting several files and dragging them into the UI area. Or open up a notepad editor that allows dragging (like Notepad++) and create a list of items and try dragging them onto the UI area.
+
+The value of the dropped item(s) will be sent to the first parameter of the command you choose to run. For an example refer to the code above. The #_data parameter is taking in the string sent to it and then we use that parameter to create a list and send it to the ListBox.
